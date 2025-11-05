@@ -1,0 +1,76 @@
+/* ---------------------------------------------------------------------- */
+/* B. Using the Combinator Selector */
+/* ---------------------------------------------------------------------- */
+
+/* Target all anchor tags (Descendant Combinator) and change the text color to red */
+/* This selects all <a> elements that are descendants of the <body> element. */
+body a {
+    color: red;
+}
+
+/* Target only the first <h2> tag (Child Combinator) and change the text and background color */
+/* The first <h2> is a direct child of <nav> */
+nav > h2:first-child {
+    color: white;
+    background-color: #3b82f6;
+    padding: 5px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* Select the first <p> tag (Adjacent Sibling Combinator) and change the text color to red */
+/* The first <p> immediately follows the <header> element */
+header + p {
+    color: green; /* Using green to distinguish from all red anchor tags */
+    font-weight: bold;
+}
+
+
+/* ---------------------------------------------------------------------- */
+/* C. Using the Attribute Selector */
+/* ---------------------------------------------------------------------- */
+
+/* Target the anchor tag with attribute "href" and change color to red and remove the text underline */
+/* This is already being handled by the combinator selector 'body a', so we'll adjust here to show the specific attribute selector usage */
+a[href] {
+    color: orange; /* Overriding previous 'red' color for demonstration */
+    text-decoration: none;
+}
+
+/* Target the anchor tag with the attribute of class name “active” (Attribute Selector) */
+a[class="active"] {
+    color: purple; /* Changed text color */
+    text-decoration: underline; /* Text style properties with underlining */
+    font-style: italic;
+}
+
+/* Target the anchor tag with the attribute of the target whose value is “_self” and change the background color */
+a[target="_self"] {
+    background-color: #fde68a; /* Light yellow background */
+    padding: 2px 4px;
+    border-radius: 2px;
+}
+
+/* ---------------------------------------------------------------------- */
+/* D. Using the Pseudo Selectors */
+/* ---------------------------------------------------------------------- */
+
+/* Target the last <p> tag (Pseudo-class) and add “...” i.e. three dots after its value (Pseudo-element) */
+p:last-of-type::after {
+    content: " ...";
+    font-weight: bold;
+    color: #ef4444; /* Red dots */
+}
+
+/* Target the list of bullet points (Pseudo-element ::marker) and change the color of the bullet points */
+li::marker {
+    color: blue;
+    font-size: 1.2em; /* Make the marker larger for visibility */
+}
+
+/* Among the three <p> tags target the 2nd tag (Pseudo-class), select the first letter of the second tag (Pseudo-element), and change the color to red and increase the font size to 30px */
+p:nth-of-type(2)::first-letter {
+    color: red;
+    font-size: 30px;
+    font-weight: 900;
+}

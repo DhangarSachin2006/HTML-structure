@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selector Demonstration</title>
+    <!-- Task A: Link the CSS file -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* General body styling for presentation */
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        nav, ul { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; border-radius: 4px; }
+        li { margin-left: 20px; }
+        p { margin-top: 15px; border: 1px dashed #eee; padding: 5px; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>TOI</h2> <!-- First h2 -->
+            <div>
+                <h2>Menu</h2>
+                <ul>
+                    <li><a href="#" target="_blank">Home</a></li>
+                    <li><a href="#" class="active" target="_self">About</a></li>
+                    <li><a href="#" target="_blank">Services</a></li>
+                    <li><a href="#" target="_blank">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <!-- Note: The p tags are siblings of the header -->
+    <p>The Times of India</p> <!-- First p -->
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur, maxime a. Deserunt distinctio doloremque repudiandae excepturi fugit repellat nostrum culpa!</p> <!-- Second p -->
+    <p>read articles</p> <!-- Last p -->
+</body>
+</html>
